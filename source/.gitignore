@@ -1,0 +1,13 @@
+/artifacts/
+/dist/
+/src/**/bin/
+/src/**/obj/
+/data/
+/runtime/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.tmp
+/.vs/

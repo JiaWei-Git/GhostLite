@@ -1,0 +1,14 @@
+Ghost Lite 2.0.0
+================
+
+Process injection and network hooks are provided by Ghost Proxifier:
+
+  Project: liliBestCoder/ghost-proxifier
+  Source:  https://github.com/liliBestCoder/ghost-proxifier
+  Pin:     tag 2.0, commit b17bdf5cd3ab930f06a6b3cf9322526963897229
+  License: MIT
+
+The complete upstream license is included in LICENSES/Ghost-Proxifier-MIT.txt.
+
+The Ghost Lite GUI does not contain Ghost Proxifier Pro binaries or licensing
+code.

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProjectGuid>{752C4D3F-13E8-4E39-A540-C8703E73641B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GhostLite</RootNamespace>
+    <AssemblyName>GhostLite</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\artifacts\build\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Application\SessionCoordinator.cs" />
+    <Compile Include="Infrastructure\DesktopProcessLauncher.cs" />
+    <Compile Include="Infrastructure\GhostCliClient.cs" />
+    <Compile Include="Infrastructure\LogSink.cs" />
+    <Compile Include="Infrastructure\NativeProcessSnapshot.cs" />
+    <Compile Include="Infrastructure\PackagedAppResolver.cs" />
+    <Compile Include="Infrastructure\ProcessTreeMonitor.cs" />
+    <Compile Include="Infrastructure\RuntimeLayout.cs" />
+    <Compile Include="Infrastructure\SettingsStore.cs" />
+    <Compile Include="Infrastructure\ShortcutResolver.cs" />
+    <Compile Include="Infrastructure\StatsListener.cs" />
+    <Compile Include="Infrastructure\StatsParser.cs" />
+    <Compile Include="Infrastructure\TcpConnectionMonitor.cs" />
+    <Compile Include="Models\GhostConfig.cs" />
+    <Compile Include="Models\LiveProcessStats.cs" />
+    <Compile Include="Models\NetworkObservation.cs" />
+    <Compile Include="Models\ProcessEntry.cs" />
+    <Compile Include="Models\SessionState.cs" />
+    <Compile Include="Models\TargetItem.cs" />
+    <Compile Include="Models\TargetProcessView.cs" />
+    <Compile Include="Models\TcpConnectionEntry.cs" />
+    <Compile Include="Models\UiSettings.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MainForm.cs" />
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest" />
+    <Content Include="Assets\app.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
